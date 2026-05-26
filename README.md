@@ -42,6 +42,10 @@ This project automatically saves email attachments from Gmail to Google Drive wi
 - Open Google Sheets  
 - Click ⚡ Automation → Run Automation  
 
+## 🎥 Demo Video
+
+[![Watch Demo](https://img.youtube.com/vi/a35XE7DVkqk/0.jpg)](https://youtu.be/a35XE7DVkqk)
+
 ---
 
 ## 📌 Use Cases
