@@ -27,29 +27,29 @@ This project automatically saves email attachments from Gmail to Google Drive wi
 
 ## ⚙️ Setup
 
-1. Add label **AutoSave** in Gmail
+1. Add label **AutoSave** in Gmail  
 2. Create Google Sheet with:
-   - Config Sheet
-   - Logs Sheet
+   - Config Sheet  
+   - Logs Sheet  
 3. Update IDs in Code.js:
-   - SPREADSHEET_ID
-   - DRIVE_FOLDER_ID
+   - SPREADSHEET_ID  
+   - DRIVE_FOLDER_ID  
 
 ---
 
 ## ▶️ Run
 
-- Open Google Sheets
-- Click ⚡ Automation → Run Automation
+- Open Google Sheets  
+- Click ⚡ Automation → Run Automation  
 
 ---
 
 ## 📌 Use Cases
 
-- Invoice automation
-- Lead document storage
-- Client file management
-- Email attachment backup
+- Invoice automation  
+- Lead document storage  
+- Client file management  
+- Email attachment backup  
 
 ---
 
